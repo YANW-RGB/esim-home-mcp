@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.esim-home/esim-home-mcp",
+  "title": "eSIM-Home Global 5G Travel & Business eSIM MCP Server",
+  "description": "Search live prepaid 5G/4G travel & business eSIM plans, local Tier-1 carriers, latency, and zero-FUP Daypass Unlimited availability across 180+ destinations.",
+  "version": "1.1.0",
+  "websiteUrl": "https://esim-home.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://esim-home.com/api/mcp"
+    }
+  ]
+}

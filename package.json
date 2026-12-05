@@ -1,0 +1,28 @@
+{
+  "name": "esim-home-mcp",
+  "version": "1.1.0",
+  "description": "Official Model Context Protocol (MCP) server for eSIM-Home.com \u2014 search live 5G travel & business eSIM prices, Tier-1 local carriers, and zero-FUP unlimited plans across 180+ destinations.",
+  "type": "module",
+  "bin": {
+    "esim-home-mcp": "./index.mjs"
+  },
+  "main": "index.mjs",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "esim",
+    "travel-esim",
+    "5g-esim",
+    "claude",
+    "chatgpt",
+    "ai-agents",
+    "streamable-http",
+    "travel-api"
+  ],
+  "homepage": "https://esim-home.com/",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

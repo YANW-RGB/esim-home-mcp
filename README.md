@@ -1,5 +1,6 @@
 # eSIM-Home Global 5G Travel & Business eSIM MCP Server
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/yanw-rgb/esim-home-mcp)
 [![MCP Remote](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20stdio-10b981)](https://esim-home.com/api/mcp)
 [![Coverage](https://img.shields.io/badge/Coverage-180%2B%20Destinations%20%7C%2095%2B%20Routes-2563eb)](https://esim-home.com/shop/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate)](LICENSE)
@@ -80,6 +81,11 @@ node index.mjs
 - **[Top 12 International Airport Arrival eSIM Guide](https://esim-home.com/international-airport-esim-guide/)** — Airport tourist SIM prices vs. pre-flight QR setup
 - **[Verified Zero-FUP Unlimited 5G Directory](https://esim-home.com/unlimited-data-esim/)** — 29 routes with zero usage-based speed throttling & unrestricted laptop hotspot
 - **[Provider Comparisons](https://esim-home.com/compare/)** — [vs Holafly](https://esim-home.com/esim-home-vs-holafly/) · [vs Airalo](https://esim-home.com/esim-home-vs-airalo/) · [vs Saily](https://esim-home.com/esim-home-vs-saily/) · [vs Nomad & Ubigi](https://esim-home.com/esim-home-vs-nomad/) · [vs $12/Day Carrier Roaming](https://esim-home.com/esim-vs-carrier-roaming/)
+
+## Related Resources
+
+- **[Global Travel eSIM Price Benchmark Dataset (GitHub, CC-BY-4.0)](https://github.com/YANW-RGB/global-esim-price-benchmark)** · **[Hugging Face Dataset (Parquet)](https://huggingface.co/datasets/zweier/global-esim-price-benchmark-2026)** — Open, daily-updated dataset benchmarking 4,363 live travel eSIM plans across 95 routes.
+- **[Official Listing on mcpservers.org](https://mcpservers.org/servers/yanw-rgb/esim-home-mcp)** — Verified directory entry for the eSIM-Home MCP Server.
 
 ---
 
